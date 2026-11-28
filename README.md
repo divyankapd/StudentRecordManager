@@ -9,7 +9,9 @@ A responsive web application developed using ASP.NET Web Forms and Bootstrap to 
 - Harsh Agrawal
 
 ## Project Supervisor
-- **Under the guidance of Prof. Tejbahadur** (Assistant Professor)## Features
+- **Under the guidance of Prof. Tejbahadur** (Assistant Professor)
+
+## Features
 - **Create Records:** Add new student profiles with structured form validation (`AddStudent.aspx`).
 - **View Directory:** Browse and inspect existing student entries in a centralized interface (`ViewStudents.aspx`).
 - **Update Information:** Modify and persist changes to existing student records (`EditStudent.aspx`).

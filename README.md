@@ -31,5 +31,11 @@ Ensure the following tools and runtimes are installed before running the project
 ## Installation & Setup
 1. **Clone the repository:**
    ```bash
+   git clone [https://github.com/divyankapd/StudentRecordManager.git](https://github.com/divyankapd/StudentRecordManager.git)
+   cd StudentRecordManager
+
+## Installation & Setup
+1. **Clone the repository:**
+   ```bash
    git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
    cd <your-repo-name>
